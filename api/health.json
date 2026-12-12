@@ -1,0 +1,60 @@
+{
+    "source":  "copart",
+    "built_at":  "2026-12-12T01:36:03.922648+00:00",
+    "db_revision":  "e7a2c4f81b06",
+    "last_success_at":  "2026-12-12T01:35:57.501608+00:00",
+    "window_end":  "2026-12-12",
+    "live_lots":  7727,
+    "cells":  392,
+    "night":  {
+                  "day":  "2026-12-12",
+                  "rows_observed":  11,
+                  "rows_expected":  11,
+                  "partial":  false
+              },
+    "counts":  {
+                   "lots":  92509,
+                   "lot_snapshots":  683336,
+                   "scrape_runs":  1175,
+                   "lot_relists":  81498,
+                   "yards":  218
+               },
+    "recent_runs":  [
+                        {
+                            "id":  1192,
+                            "started_at":  "2026-12-12T01:35:57.501608+00:00",
+                            "status":  "ok",
+                            "records_parsed":  481,
+                            "watch_label":  "TESLA MODEL 3"
+                        },
+                        {
+                            "id":  1191,
+                            "started_at":  "2026-12-12T01:35:36.697312+00:00",
+                            "status":  "ok",
+                            "records_parsed":  1782,
+                            "watch_label":  "FORD F150"
+                        },
+                        {
+                            "id":  1190,
+                            "started_at":  "2026-12-12T01:35:35.180822+00:00",
+                            "status":  "ok",
+                            "records_parsed":  9,
+                            "watch_label":  "HONDA ACCORD CROSSTOUR"
+                        },
+                        {
+                            "id":  1189,
+                            "started_at":  "2026-12-12T01:35:12.810601+00:00",
+                            "status":  "ok",
+                            "records_parsed":  1888,
+                            "watch_label":  "HONDA ACCORD"
+                        },
+                        {
+                            "id":  1188,
+                            "started_at":  "2026-12-12T01:35:10.618254+00:00",
+                            "status":  "ok",
+                            "records_parsed":  29,
+                            "watch_label":  "TOYOTA CAMRY SOLARA"
+                        }
+                    ],
+    "published_at":  "2026-12-12T01:42:06Z"
+}
